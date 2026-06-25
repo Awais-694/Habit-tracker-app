@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                          /* Modern JavaScript version target */
+    "module": "CommonJS",                        /* Node.js standard module system */
+    "lib": ["ES2022"],                           /* Modern JS features enable kiye */
+    "outDir": "./dist",                          /* Compile hone ke baad JS code is folder mein jayega */
+    "rootDir": "./src",                          /* Hamara saara TypeScript code is folder mein hoga */
+    "strict": true,                              /* Full Type-Checking Alert Mode on! */
+    "noImplicitAny": true,                       /* Kisi bhi variable ko bina type ke 'any' banana mana hai */
+    "strictNullChecks": true,                    /* null aur undefined ko sakhti se check karega */
+    "esModuleInterop": true,                     /* Plain JS aur TS imports ko aapas mein jorhta hai */
+    "skipLibCheck": true,                        /* Node modules ke andar ki libraries ki type checking skip karega */
+    "forceConsistentCasingInFileNames": true     /* Files ke naam mein caps/small letters ka dhyan rakhega */
+  },
+  "include": ["src/**/*"]                        /* Sirf src folder ke andar ka TS code compile hoga */
+}
